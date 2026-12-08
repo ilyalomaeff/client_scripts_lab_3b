@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Справочник пользователей — 3Б</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Справочник пользователей</h1>
+    <p class="author">Ломаев И.С. · БПИ-23-РП-2 · Задание 3Б</p>
+    <button id="loadUsers" type="button">Загрузить пользователей</button>
+    <label for="nameSearch">Поиск по имени</label>
+    <input id="nameSearch" type="search" disabled autocomplete="off">
+    <p id="usersMessage" class="message" role="status" aria-live="polite"></p>
+    <div class="columns">
+      <section aria-labelledby="usersHeading">
+        <h2 id="usersHeading">Пользователи</h2>
+        <div id="userList"></div>
+      </section>
+      <section aria-labelledby="postsHeading">
+        <h2 id="postsHeading">Публикации</h2>
+        <p id="postsMessage" class="message" role="status" aria-live="polite">Пользователь не выбран.</p>
+        <button id="retryPosts" type="button" hidden>Повторить запрос</button>
+        <div id="postList"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
